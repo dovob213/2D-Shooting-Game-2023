@@ -15,7 +15,4 @@
 - `Assets/Scripts/Background.cs` - 배경 스크롤링
 - `Assets/Scripts/Item.cs` - 아이템 로직
 
-## 복원 참고사항
-- 소스코드는 유튜브 설명 영상 캡쳐에서 복원되었습니다.
-- 에셋(스프라이트, 사운드 등)은 포함되어 있지 않습니다.
-- `// TODO: 캡쳐에서 확인 불가` 주석이 있는 부분은 원본 코드를 확인할 수 없는 부분입니다.
+대회 참여 영상 https://youtu.be/nZzl-a0QB4w
